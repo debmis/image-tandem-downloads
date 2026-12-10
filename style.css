@@ -37,13 +37,9 @@ h2 { font-size: clamp(1.8rem, 3.5vw, 3rem); letter-spacing: -.04em; line-height:
 .mode-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.25rem, 2.5vw, 2.3rem); margin-top: 1.75rem; }
 h3 { font-size: 1.2rem; line-height: 1.25; }
 .mode-grid h3 { margin-top: 1rem; }
-.modes p, .downloads p { margin-top: .45rem; color: var(--muted); line-height: 1.6; }
+.modes p, .download p { margin-top: .45rem; color: var(--muted); line-height: 1.6; }
 
-.downloads { background: #182022; border: 1px solid var(--line); border-radius: 1rem; padding: clamp(1.35rem, 4vw, 3.25rem); }
-.download-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; margin-top: 1.6rem; }
-.download-option { border: 1px solid var(--line); border-radius: .65rem; padding: 1.2rem; }
-.store-option { border-color: #80bcb0; background: #213632; }
-.release-status { display: inline-block; color: var(--accent); font-size: .87rem; margin-top: .8rem; }
+.download { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: 1.25rem 2rem; background: #182022; border: 1px solid var(--line); border-radius: 1rem; padding: clamp(1.35rem, 4vw, 3.25rem); }
 .site-footer { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; color: var(--muted); padding-block: 2rem; font-size: .9rem; }
 .site-footer div { display: flex; gap: 1rem; }
 
@@ -53,6 +49,5 @@ h3 { font-size: 1.2rem; line-height: 1.25; }
 }
 
 @media (max-width: 620px) {
-  .mode-grid, .download-options { grid-template-columns: 1fr; }
-  .mode-grid { gap: 1.75rem; }
+  .mode-grid { grid-template-columns: 1fr; gap: 1.75rem; }
 }
