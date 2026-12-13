@@ -3,72 +3,189 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Compare screenshots, photo edits, and design revisions on Windows. See up to four images at once and link zoom and pan across them.">
-  <meta name="theme-color" content="#111618">
-  <meta property="og:title" content="Image Tandem">
-  <meta property="og:description" content="Compare images side by side and see what changed.">
-  <meta property="og:image" content="https://debmis.github.io/image-tandem-downloads/media/pair.webp">
+  <title>Image Tandem — Compare images and see what changed on Windows</title>
+  <meta name="description" content="Image Tandem is a free Windows app for comparing screenshots, photo edits, and design revisions. Link zoom and pan, wipe between versions, highlight changed pixels, mark up, share, and record walkthroughs. Works offline.">
+  <meta name="theme-color" content="#0e1014">
   <link rel="canonical" href="https://debmis.github.io/image-tandem-downloads/">
   <link rel="icon" href="media/icon.png" type="image/png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Image Tandem">
+  <meta property="og:title" content="Image Tandem — See what changed between images">
+  <meta property="og:description" content="Compare up to four images on Windows. Linked zoom, Wipe, pixel Difference, highlights, PNG sharing, and narrated walkthroughs.">
+  <meta property="og:url" content="https://debmis.github.io/image-tandem-downloads/">
+  <meta property="og:image" content="https://debmis.github.io/image-tandem-downloads/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="style.css">
-  <title>Image Tandem — Compare images on Windows</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Image Tandem – Compare Images",
+    "operatingSystem": "Windows 11",
+    "applicationCategory": "MultimediaApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "downloadUrl": "https://apps.microsoft.com/detail/9NBNZF52B42Q",
+    "screenshot": "https://debmis.github.io/image-tandem-downloads/media/pair.webp",
+    "publisher": { "@type": "Organization", "name": "Polestar" }
+  }
+  </script>
+  <script defer src="script.js"></script>
 </head>
 <body>
-  <header class="site-header wrap">
-    <a class="brand" href="./"><img src="media/icon.png" width="38" height="38" alt=""> Image Tandem</a>
-    <a class="nav-link" href="#get">Get the app</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="./"><img src="media/icon.png" width="32" height="32" alt=""> Image Tandem</a>
+      <nav aria-label="Site">
+        <a href="#compare">Features</a>
+        <a href="#demo">Demo</a>
+        <a class="button small" href="https://apps.microsoft.com/detail/9NBNZF52B42Q">Get the app</a>
+      </nav>
+    </div>
   </header>
-  <main>
-    <section class="hero wrap" aria-labelledby="intro">
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <h1 id="intro">See what changed.</h1>
-        <p>Compare photo edits, screenshots, and design revisions side by side. Link zoom and pan to inspect the same detail in every version.</p>
-        <a class="button primary" href="#demo">Watch the demo <span aria-hidden="true">↓</span></a>
-        <p class="platform">Windows 11 24H2 or later</p>
+        <p class="eyebrow">Image comparison for Windows 11</p>
+        <h1 id="hero-title">See what changed.</h1>
+        <p class="lede">Compare screenshots, photo edits, and design revisions in one window. Zoom both images together, wipe between them, light up every changed pixel, then mark it up and share what you found.</p>
+        <div class="actions">
+          <a class="button primary" href="https://apps.microsoft.com/detail/9NBNZF52B42Q">
+            <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path fill="currentColor" d="M1 3.5 8 2.6v6.7H1Zm8-1L19 1v8.3H9ZM1 10.7h7v6.7l-7-.9Zm8 0h10V19L9 17.6Z"/></svg>
+            Get it free from Microsoft Store
+          </a>
+          <a class="button ghost" href="#demo">Watch the demo <span aria-hidden="true">↓</span></a>
+        </div>
+        <ul class="facts" aria-label="At a glance">
+          <li>Free</li><li>No account</li><li>Works offline</li><li>x64 and Arm64</li>
+        </ul>
       </div>
-      <figure class="hero-image">
-        <img src="media/pair.webp" width="1600" height="900" alt="Two versions of a lakeside photo open side by side with Link views enabled.">
+      <figure class="hero-shot">
+        <img src="media/pair.webp" width="1600" height="900" alt="Image Tandem in Pair layout, showing an original lakeside photo next to a retouched version.">
       </figure>
     </section>
-    <section class="modes wrap" aria-labelledby="modes-title">
-      <h2 id="modes-title">Three ways to compare</h2>
-      <div class="mode-grid">
-        <article>
-          <img src="media/detail.webp" width="960" height="540" loading="lazy" alt="Two images zoomed in on the same lakeside building.">
-          <h3>Pair</h3>
-          <p>Put two images side by side. Zoom and pan together to check details at the same scale.</p>
-        </article>
-        <article>
-          <img src="media/grid.webp" width="960" height="540" loading="lazy" alt="Four edits of the same photo arranged in a grid.">
+
+    <section class="section wrap" id="compare" aria-labelledby="compare-title">
+      <div class="section-head">
+        <p class="eyebrow">Pair</p>
+        <h2 id="compare-title">Three ways to compare two images</h2>
+        <p>Switch modes with one click. Your images stay loaded across every mode and layout, so you can try each view in seconds.</p>
+      </div>
+      <div class="modes" data-tabs>
+        <div class="mode-tabs" role="tablist" aria-label="Compare modes">
+          <button role="tab" id="tab-side" aria-controls="panel-side" aria-selected="true">Side by side</button>
+          <button role="tab" id="tab-wipe" aria-controls="panel-wipe" aria-selected="false" tabindex="-1">Wipe</button>
+          <button role="tab" id="tab-diff" aria-controls="panel-diff" aria-selected="false" tabindex="-1">Difference</button>
+        </div>
+        <div class="mode-panel" role="tabpanel" id="panel-side" aria-labelledby="tab-side">
+          <img src="media/linked-detail.webp" width="1600" height="900" loading="lazy" alt="Both images zoomed to the same window of the boathouse, with linked views.">
+          <div>
+            <h3>Side by side, perfectly in step</h3>
+            <p>Scroll to zoom and drag to pan. With Link views on, both images move together, so the same detail is always in view. Jump to Fit, or to 100% for a true one-to-one pixel view that accounts for display scaling.</p>
+          </div>
+        </div>
+        <div class="mode-panel" role="tabpanel" id="panel-wipe" aria-labelledby="tab-wipe">
+          <img src="media/wipe.webp" width="1600" height="900" loading="lazy" alt="Wipe mode with a vertical divider splitting the original and retouched photo across a window's shutters.">
+          <div>
+            <h3>Wipe one version over the other</h3>
+            <p>Stack B on top of A and drag the divider to reveal either image. It is the quickest way to catch a shifted edge, a recoloured element, or a crop that moved.</p>
+          </div>
+        </div>
+        <div class="mode-panel" role="tabpanel" id="panel-diff" aria-labelledby="tab-diff">
+          <img src="media/difference.webp" width="1600" height="900" loading="lazy" alt="Difference mode highlighting changed pixels on the shutters and an added boat, with a tolerance slider and changed-pixel count.">
+          <div>
+            <h3>Light up every changed pixel</h3>
+            <p>Difference paints changed pixels so nothing slips by. Raise the tolerance to ignore compression noise, and read the exact count and percentage of pixels that changed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap feature" aria-labelledby="share-title">
+      <figure><img src="media/highlight-share.webp" width="1600" height="900" loading="lazy" alt="Two yellow highlight boxes drawn on the retouched image, with the Share menu open showing Copy comparison image and Save comparison PNG."></figure>
+      <div>
+        <p class="eyebrow">Review</p>
+        <h2 id="share-title">Point at it, then pass it on</h2>
+        <p>Drag a highlight around anything that needs attention. Move it, delete it, or undo an edit. When you are ready, copy the comparison to the clipboard or save it as a PNG, complete with labels and highlights, and drop it straight into a chat, ticket, or email.</p>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="layouts-title">
+      <div class="section-head">
+        <p class="eyebrow">Layouts</p>
+        <h2 id="layouts-title">More than two? Use Grid or Reference.</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="media/grid.webp" width="1600" height="900" loading="lazy" alt="Grid layout showing four versions of the photo: original, retouched, warm, and cool.">
           <h3>Grid</h3>
-          <p>See up to four versions at once and adjust the columns to suit your screen.</p>
+          <p>See up to four versions at once and choose how many columns fit your screen. Linked zoom works across every pane.</p>
         </article>
-        <article>
-          <img src="media/reference.webp" width="960" height="540" loading="lazy" alt="The original stays on the left while three alternatives appear in the thumbnail rail.">
+        <article class="card">
+          <img src="media/reference.webp" width="1600" height="900" loading="lazy" alt="Reference layout with the original pinned on the left and a rail of three candidates.">
           <h3>Reference</h3>
-          <p>Keep the original in view as you switch between candidates.</p>
+          <p>Pin the original on the left and step through candidates from the thumbnail rail. Ideal for picking the best edit against a fixed baseline.</p>
         </article>
       </div>
     </section>
-    <section class="demo wrap" id="demo" aria-labelledby="demo-title">
-      <h2 id="demo-title">Image Tandem in action</h2>
-      <video aria-labelledby="demo-title" controls playsinline preload="none" width="1600" height="900" poster="media/demo-poster.webp">
+
+    <section class="section wrap feature reverse" aria-labelledby="projects-title">
+      <figure><img src="media/record.webp" width="1600" height="900" loading="lazy" alt="Record walkthrough dialog with a microphone picker, input level meter, and an option to record without a microphone."></figure>
+      <div>
+        <p class="eyebrow">Projects and walkthroughs</p>
+        <h2 id="projects-title">Save the review. Record the explanation.</h2>
+        <p>Save a comparison as a project and Image Tandem keeps the images, highlights, and view together, saving as you work. Reopen it any time from Recent Projects, or move the whole folder to another PC.</p>
+        <p>Inside a project, choose Record to capture a walkthrough of the comparison, narrated or silent. Play, rename, or export each take as a standalone MP4.</p>
+      </div>
+    </section>
+
+    <section class="section wrap demo" id="demo" aria-labelledby="demo-title">
+      <div class="section-head">
+        <p class="eyebrow">Demo</p>
+        <h2 id="demo-title">Image Tandem in 80 seconds</h2>
+      </div>
+      <video controls playsinline preload="none" width="1920" height="1080" poster="media/demo-poster.webp" aria-labelledby="demo-title">
         <source src="media/demo.mp4" type="video/mp4">
-        <track kind="captions" src="media/demo.en.vtt" srclang="en" label="English">
-        <a href="media/demo.mp4">Watch the Image Tandem demo</a>
+        <track kind="captions" src="media/demo.en.vtt" srclang="en" label="English" default>
+        <a href="media/demo.mp4">Download the Image Tandem demo video</a>
       </video>
     </section>
-    <section class="download wrap" id="get" aria-labelledby="download-title">
-      <div>
-        <h2 id="download-title">Get Image Tandem</h2>
-        <p>Image Tandem will be free on the Microsoft Store once it’s released.</p>
+
+    <section class="section wrap" aria-labelledby="details-title">
+      <div class="section-head">
+        <p class="eyebrow">Details</p>
+        <h2 id="details-title">Built for focused, private review</h2>
       </div>
-      <span class="store-status">In Microsoft Store review</span>
+      <ul class="details">
+        <li><h3>Private by design</h3><p>Everything runs on your PC. No account, no ads, no analytics, and nothing is uploaded.</p></li>
+        <li><h3>Fast to load</h3><p>Open several files at once, drop them on a pane, or paste a screenshot straight from the clipboard.</p></li>
+        <li><h3>Pixel accurate</h3><p>100% means one image pixel per screen pixel, even on high-DPI displays.</p></li>
+        <li><h3>Keyboard friendly</h3><p>Pan with the arrow keys, save with Ctrl+S, and use every drag control from the keyboard.</p></li>
+        <li><h3>Your theme</h3><p>Light, dark, or follow Windows, with full support for high-contrast themes.</p></li>
+        <li><h3>Native everywhere</h3><p>Built with WinUI 3 for Windows 11, running natively on x64 and Arm64.</p></li>
+      </ul>
+      <figure class="light-shot"><img src="media/light.webp" width="1600" height="900" loading="lazy" alt="Image Tandem in Light appearance, showing four images in Grid with highlights."></figure>
+    </section>
+
+    <section class="get wrap" id="get" aria-labelledby="get-title">
+      <img src="media/icon.png" width="72" height="72" alt="">
+      <div>
+        <h2 id="get-title">Get Image Tandem</h2>
+        <p>Free on the Microsoft Store for Windows 11, version 24H2 or later.</p>
+      </div>
+      <a class="button primary" href="https://apps.microsoft.com/detail/9NBNZF52B42Q">Get it from Microsoft Store</a>
     </section>
   </main>
+
   <footer class="site-footer wrap">
-    <span>Image Tandem by Polestar</span>
-    <div><a href="https://debmis.github.io/image-tandem-privacy/">Privacy</a><a href="mailto:stackandflowtech@gmail.com">Support</a></div>
+    <p>Image Tandem by Polestar. Demo photo by Luca Bravo, <a href="https://commons.wikimedia.org/wiki/File:Seclusion_in_Lago_di_Braies_(Unsplash).jpg">CC0</a>, with edits.</p>
+    <nav aria-label="Footer">
+      <a href="https://debmis.github.io/image-tandem-privacy/">Privacy</a>
+      <a href="mailto:stackandflowtech@gmail.com">Support</a>
+    </nav>
   </footer>
 </body>
 </html>
