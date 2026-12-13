@@ -1,5 +1,5 @@
-# Image Tandem
+# Image Tandem website
 
-This repository hosts the [Image Tandem website](https://debmis.github.io/image-tandem-downloads/). The first Microsoft Store submission is in review.
+This repository hosts the [Image Tandem website](https://debmis.github.io/image-tandem-downloads/). Image Tandem is available free from the [Microsoft Store](https://apps.microsoft.com/detail/9NBNZF52B42Q).
 
-The website previews use color variations of [a CC0 photo by Luca Bravo](https://commons.wikimedia.org/wiki/File:Seclusion_in_Lago_di_Braies_(Unsplash).jpg).
+The site is static HTML and CSS published with GitHub Pages from `main`. Screenshots and the demo video come from the running app. They show edited versions of [a CC0 photo by Luca Bravo](https://commons.wikimedia.org/wiki/File:Seclusion_in_Lago_di_Braies_(Unsplash).jpg).
